@@ -1,0 +1,11 @@
+{
+  "name": "Remix hackbites-4.0",
+  "description": "Imported from GitHub",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
